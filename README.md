@@ -5,11 +5,10 @@ Material da aula de Desenvolvimento WEB. O foco é o ensino de HTML, CSS e JS.
 <p>WEB102 - Dos Sites às Aplicações Web: Entendendo os bastidores</p>
 <p>WEB103 - HTML: Dando Estrutura à Informação</p>
 <p>WEB104 - HTML Semântico: Páginas Profissionais</p>
-<p>WEB105 - Imagens, Tabelas e Formulários em HTML</p>
-<p>WEB106 - Acessibilidade Web: Tornando Seu Site para Todos</p>
-<p>WEB107 - Introdução ao CSS: Cores, Fontes, Seletores e Estilização Básica</p>
-<p>WEB108 - Box Model, Classes, IDs e Organização Visual 
-com CSS</p>
+<p>WEB105 - Tornando as Páginas Úteis: Imagens, Tabelas e Formulários </p>
+<p>WEB106 - Qualidade Web: Construindo Sites para Todas as Pessoas</p>
+<p>WEB107 - CSS: Transformando Estrutura em Interface</p>
+<p>WEB108 - Box Model e Organização Visual: Como os Navegadores Enxergam a Página</p>
 <p>WEB109 - xx</p>
 <p>WEB110 - xx</p>
 <p>WEB111 - xx</p>
