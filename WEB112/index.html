@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil - Tio LOBIANCO | WEB112</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<div class="layout">
+  <header class="cabecalho">
+    <img class="foto-perfil" src="imagens/lobianco.jpg" alt="Foto de perfil de Tio Lobianco">
+    <h1>Tio <span class="destaque">LOBIANCO</span></h1>
+    <p>Professor de ADS e Jogos Digitais</p>
+  </header>
+  <nav class="menu" aria-label="Navegação principal"><ul>
+    <li><a href="#sobre">Sobre</a></li><li><a href="#leciono">Atuação</a></li>
+    <li><a href="#hobbies">Hobbies</a></li><li><a href="#projetos">Projetos</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul></nav>
+  <main class="conteudo">
+    <section class="card" id="sobre"><h2>Sobre mim</h2><p>Sou professor e gosto de compartilhar conhecimentos de tecnologia.</p></section>
+    <section class="card" id="leciono"><h2>O que leciono</h2><p>Análise e Desenvolvimento de Sistemas e Jogos Digitais.</p></section>
+    <section class="card" id="hobbies"><h2>Hobbies e interesses</h2><div class="galeria">
+      <figure><img src="imagens/linguagens.jpg" alt="Linguagens de programação"><figcaption>Linguagens</figcaption></figure>
+      <figure><img src="imagens/emergentes.webp" alt="Tecnologias emergentes"><figcaption>Tecnologias emergentes</figcaption></figure>
+      <figure><img src="imagens/filmes.jpg" alt="Filmes"><figcaption>Filmes</figcaption></figure>
+      <figure><img src="imagens/logica.jpg" alt="Jogos de lógica"><figcaption>Jogos de lógica</figcaption></figure>
+    </div></section>
+    <section class="card" id="objetivo"><h2>Objetivos</h2><ol><li>Ensinar tecnologia</li><li>Produzir conteúdo</li><li>Aprender continuamente</li></ol></section>
+    <section class="card" id="projetos"><h2>Meus projetos</h2><div class="projetos-flex">
+      <article class="projeto-card"><img src="imagens/projeto-web.jpg" alt="Interface web"><h3>Projeto atual</h3><p>Minha Presença Digital com HTML e CSS.</p></article>
+      <article class="projeto-card"><img src="imagens/projeto-cadastro.jpg" alt="Formulário de cadastro"><h3>Projeto futuro</h3><p>Cadastro com JavaScript.</p></article>
+      <article class="projeto-card"><img src="imagens/projeto-dashboard.jpg" alt="Painel de indicadores"><h3>Projeto dos sonhos</h3><p>Dashboard com APIs.</p></article>
+    </div></section>
+    <section class="card" id="sites"><h2>Sites úteis</h2><div class="tabela-rolagem" role="region" aria-label="Tabela de sites úteis" tabindex="0"><table><thead><tr><th scope="col">Site</th><th scope="col">Utilidade</th></tr></thead><tbody>
+      <tr><td>MDN</td><td>Documentação Web</td></tr><tr><td>GitHub</td><td>Repositórios</td></tr><tr><td>W3C</td><td>Padrões Web</td></tr><tr><td>Stack Overflow</td><td>Dúvidas técnicas</td></tr><tr><td>Google</td><td>Pesquisa</td></tr>
+    </tbody></table></div></section>
+    <section class="card" id="laboratorio"><h2>Laboratório JavaScript - WEB112</h2>
+      <p>Nesta aula, os resultados são exibidos no <strong>Console do navegador (F12)</strong>. A manipulação da página será estudada na WEB113.</p>
+      <p>Os exemplos executam variáveis, operadores, condicionais, funções e uma repetição simples.</p>
+      <p>Abra o Console e atualize a página para acompanhar os resultados.</p>
+    </section>
+    <section class="card" id="contato"><h2>Contato</h2><p><a href="mailto:jose.lobianco@cps.sp.gov.br">Enviar e-mail</a></p></section>
+    <section class="card" id="contato-form"><h2>Formulário de contato</h2>
+      <form action="#contato-form" method="get">
+        <label for="nome">Nome</label><input id="nome" name="nome" type="text" required>
+        <label for="email">E-mail</label><input id="email" name="email" type="email" required>
+        <label for="assunto">Assunto</label><select id="assunto" name="assunto"><option>Dúvida</option><option>Projeto</option><option>Outro</option></select>
+        <label for="mensagem">Mensagem</label><textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+        <button type="submit">Enviar</button>
+      </form><p class="nota">Demonstração: o formulário ainda não envia mensagens a um servidor.</p>
+    </section>
+  </main>
+  <aside class="barra-lateral card"><h2>Curiosidades</h2><p>Interesses: tecnologia, cinema e lógica.</p><h3>Links úteis</h3><ul><li><a href="https://developer.mozilla.org/pt-BR/">MDN</a></li><li><a href="https://github.com/">GitHub</a></li></ul></aside>
+  <footer class="rodape"><p><a href="mailto:jose.lobianco@cps.sp.gov.br">José Luís Barboza Lobianco</a> - 2026</p></footer>
+</div>
+</body>
+</html>

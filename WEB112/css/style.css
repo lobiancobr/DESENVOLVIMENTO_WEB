@@ -1,0 +1,20 @@
+/* WEB107-110: identidade visual, componentes e responsividade */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',sans-serif;color:#333;background:#f8f9fa;max-width:1200px;margin:0 auto;padding:12px}
+img{max-width:100%;height:auto}
+a{color:#1766a5}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #005fcc;outline-offset:3px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:'header' 'menu' 'main' 'aside' 'footer';gap:12px}
+.cabecalho{grid-area:header;background:#174c78;color:white;text-align:center;padding:22px;border-radius:12px}
+.cabecalho h1{margin:.4em 0}.destaque{color:#7ed6ff}.foto-perfil{width:140px;height:140px;object-fit:cover;border-radius:50%}
+.menu{grid-area:menu;background:#e5f1fb;border-radius:10px;padding:10px}.menu ul{display:flex;flex-direction:column;align-items:stretch;gap:8px;margin:0;padding:0;list-style:none}.menu a{display:block;padding:10px;text-align:center;text-decoration:none;border-radius:6px}.menu a:hover{background:#cde5f7}
+.conteudo{grid-area:main;min-width:0}.barra-lateral{grid-area:aside;min-width:0;align-self:start}.rodape{grid-area:footer;text-align:center;background:#174c78;padding:18px;border-radius:10px}.rodape a{color:white}
+.card{background:white;border:1px solid #dbe4ed;border-radius:12px;padding:16px;margin:12px 0;min-width:0;box-shadow:0 2px 7px #0000000b}.card h2{color:#174c78}
+.galeria{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}.galeria figure{flex:1 1 140px;max-width:220px;margin:0;text-align:center}.galeria img{width:100%;height:140px;object-fit:cover;border-radius:8px}
+.projetos-flex{display:flex;flex-direction:column;gap:12px}.projeto-card{flex:1 1 auto;border:1px solid #ddd;border-radius:10px;padding:15px;background:#f8f9fa}.projeto-card img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+.tabela-rolagem{max-width:100%;overflow-x:auto}.tabela-rolagem table{width:100%;min-width:450px;border-collapse:collapse}th,td{border:1px solid #c9d6e2;padding:10px;text-align:left}th{background:#e5f1fb}
+label{display:block;margin-top:12px;font-weight:600}input,select,textarea{width:100%;max-width:100%;padding:10px;border:1px solid #9fb0c0;border-radius:6px}button{margin-top:14px;padding:12px 18px;min-height:44px;background:#1766a5;color:white;border:0;border-radius:8px;cursor:pointer}.nota{font-size:.9rem;color:#555}
+@media(min-width:768px){body{padding:20px}.layout{gap:18px}.menu ul{flex-direction:row;flex-wrap:wrap;justify-content:center}.projetos-flex{flex-direction:row;flex-wrap:wrap}.projeto-card{flex:1 1 calc(50% - 12px)}.foto-perfil{width:180px;height:180px}}
+@media(min-width:1024px){.layout{grid-template-columns:minmax(0,3fr) minmax(220px,1fr);grid-template-areas:'header header' 'menu menu' 'main aside' 'footer footer';gap:20px}.projeto-card{flex:1 1 190px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* WEB112: nenhuma alteracao visual obrigatoria. O JS trabalha no Console. */
