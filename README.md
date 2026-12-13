@@ -12,8 +12,8 @@ Material da aula de Desenvolvimento WEB. O foco é o ensino de HTML, CSS e JS.
 <p>WEB109 - Layouts Modernos com Flexbox e Grid</p>
 <p>WEB110 - Design Responsivo: Construindo para o Mundo Real</p>
 <p>WEB111 - Git e GitHub: Controlando a Evolução dos Projetos</p>
-<p>WEB112 - xx</p>
-<p>WEB113 - xx</p>
-<p>WEB114 - xx</p>
-<p>WEB115 - xx</p>
+<p>WEB112 - JavaScript: Dando Vida às Páginas Web</p>
+<p>WEB113 - JavaScript e o DOM: Tornando a Página Interativa</p>
+<p>WEB114 - APIs e JSON: Conectando Sua Aplicação ao Mundo</p>
+<p>WEB115 - Segurança Web, Publicação e Apresentação do Projeto Final</p>
 
