@@ -1,0 +1,148 @@
+/* =====================================================
+   WEB113 - Minha Presença Digital
+   1. Base e acessibilidade
+   2. Estrutura da pagina (Grid)
+   3. Componentes (Flexbox)
+   4. Formularios e tabelas
+   5. Interatividade DOM
+   6. Responsividade e preferencias
+   ===================================================== */
+
+/* 1. Base */
+:root {
+  --fundo: #f8f9fa;
+  --superficie: #fff;
+  --texto: #333;
+  --primaria: #174c78;
+  --link: #1766a5;
+  --borda: #dbe4ed;
+  --suave: #e5f1fb;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 12px;
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: 'Poppins', sans-serif;
+}
+img { max-width: 100%; height: auto; }
+a { color: var(--link); }
+:focus-visible { outline: 3px solid #0b63ce; outline-offset: 3px; }
+
+/* 2. Estrutura */
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: 'header' 'menu' 'main' 'aside' 'footer';
+  gap: 12px;
+}
+.cabecalho {
+  grid-area: header;
+  padding: 22px;
+  border-radius: 12px;
+  background: var(--primaria);
+  color: white;
+  text-align: center;
+}
+.cabecalho h1 { margin: .4em 0; }
+.destaque { color: #7ed6ff; }
+.foto-perfil { width: 140px; height: 140px; object-fit: cover; border-radius: 50%; }
+.menu { grid-area: menu; padding: 10px; background: var(--suave); border-radius: 10px; }
+.menu ul { display: flex; flex-direction: column; gap: 8px; padding: 0; margin: 0; list-style: none; }
+.menu a { display: block; padding: 10px; text-align: center; text-decoration: none; border-radius: 6px; }
+.menu a:hover { background: #cde5f7; }
+.conteudo { grid-area: main; min-width: 0; }
+.barra-lateral { grid-area: aside; min-width: 0; align-self: start; }
+.rodape { grid-area: footer; padding: 18px; background: var(--primaria); text-align: center; border-radius: 10px; }
+.rodape a { color: white; }
+
+/* 3. Componentes */
+.card {
+  min-width: 0;
+  margin: 12px 0;
+  padding: 16px;
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  background: var(--superficie);
+  box-shadow: 0 2px 7px #0000000b;
+}
+.card h2 { color: var(--primaria); }
+.galeria { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+.galeria figure { flex: 1 1 140px; max-width: 220px; margin: 0; text-align: center; }
+.galeria img { width: 100%; height: 140px; object-fit: cover; border-radius: 8px; }
+.projetos-flex { display: flex; flex-direction: column; gap: 12px; }
+.projeto-card { flex: 1 1 auto; padding: 15px; border: 1px solid var(--borda); border-radius: 10px; background: var(--fundo); }
+.projeto-card img { width: 100%; height: 160px; object-fit: cover; border-radius: 8px; }
+
+/* 4. Tabelas e formularios */
+.tabela-rolagem { max-width: 100%; overflow-x: auto; }
+table { width: 100%; min-width: 450px; border-collapse: collapse; }
+th, td { padding: 10px; border: 1px solid var(--borda); text-align: left; }
+th { background: var(--suave); }
+label { display: block; margin-top: 12px; font-weight: 600; }
+input, select, textarea { width: 100%; max-width: 100%; padding: 10px; border: 1px solid #9fb0c0; border-radius: 6px; }
+button { min-height: 44px; margin: 8px 8px 8px 0; padding: 10px 16px; background: var(--link); color: white; border: 0; border-radius: 8px; cursor: pointer; }
+button:hover { filter: brightness(1.12); }
+.nota { font-size: .9rem; }
+
+/* 5. Estados controlados pelo JavaScript */
+.acoes { display: flex; flex-wrap: wrap; gap: 8px; }
+.resultado { padding: 12px; background: var(--suave); border-radius: 8px; }
+.card-destaque { border: 3px solid #e0a600; box-shadow: 0 0 0 3px #e0a60033; }
+.tema-escuro {
+  --fundo: #15212e;
+  --superficie: #233447;
+  --texto: #f3f7fb;
+  --primaria: #9cd5ff;
+  --link: #9cd5ff;
+  --borda: #50677b;
+  --suave: #344b60;
+}
+.tema-escuro .cabecalho, .tema-escuro .rodape { background: #10283d; }
+.tema-escuro .menu a:hover { background: #46647d; }
+.tema-escuro input, .tema-escuro select, .tema-escuro textarea { background: #fff; color: #222; }
+.tema-escuro button { background: #216a9c; }
+
+/* 6. Mobile First: tablet e desktop */
+@media (min-width: 768px) {
+  body { padding: 20px; }
+  .layout { gap: 18px; }
+  .menu ul { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+  .projetos-flex { flex-direction: row; flex-wrap: wrap; }
+  .projeto-card { flex: 1 1 calc(50% - 12px); }
+  .foto-perfil { width: 180px; height: 180px; }
+}
+@media (min-width: 1024px) {
+  .layout {
+    grid-template-columns: minmax(0, 3fr) minmax(220px, 1fr);
+    grid-template-areas: 'header header' 'menu menu' 'main aside' 'footer footer';
+    gap: 20px;
+  }
+  .projeto-card { flex: 1 1 190px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* 7. WEB114 - Componentes de consulta de APIs */
+.api-bloco {
+  margin-block: 18px;
+  padding: 16px;
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  background: var(--fundo);
+}
+.api-bloco h3 { margin-top: 0; }
+.dados-api {
+  margin-top: 14px;
+  padding: 14px;
+  border-radius: 8px;
+  background: var(--superficie);
+  overflow-wrap: anywhere;
+}
+.dados-api dt { font-weight: 600; }
+.dados-api dd { margin: 0 0 8px; }
+.dados-api img { max-width: 96px; border-radius: 50%; }
+[hidden] { display: none !important; }
+button:disabled { cursor: wait; opacity: .65; }
